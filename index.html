@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Nguyễn Bá Minh Quang — Creative Ads & Marketing Leader Portfolio</title>
-  <meta name="description" content="Portfolio của Nguyễn Bá Minh Quang — Creative Ads & Marketing Leader với hơn 6 năm kinh nghiệm Performance Advertising, quản lý team 7 nhân sự, gánh 1.5 tỷ/tháng ngân sách ads và ứng dụng AI Automation." />
+  <title>Nguyễn Bá Minh Quang — Marketing Leader & Manager Portfolio</title>
+  <meta name="description" content="Portfolio của Nguyễn Bá Minh Quang — Marketing Leader / Manager với hơn 6 năm kinh nghiệm quản trị Marketing đa kênh (Brand, Social, SEO, Media, E-commerce, Performance Ads), tối ưu phễu chuyển đổi, điều hành đội ngũ và ứng dụng AI Automation." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,400&family=JetBrains+Mono:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&display=swap" rel="stylesheet" />
@@ -223,6 +223,7 @@
       border-color: var(--brand);
       color: var(--brand);
     }
+    .cv-label-short { display: none; }
     .btn-primary {
       display: inline-flex;
       align-items: center;
@@ -1246,6 +1247,275 @@
       cursor: pointer;
     }
 
+    /* ============================================================
+       60-DAY PROBATION IMPACT ROADMAP (EDITORIAL ASYMMETRIC)
+       ============================================================ */
+    .roadmap-section {
+      background: #FFFFFF;
+      border-top: 1px solid var(--border);
+      overflow: clip;
+    }
+    .roadmap-grid {
+      display: grid;
+      grid-template-columns: 0.78fr 1.22fr;
+      gap: 56px;
+      align-items: start;
+    }
+    .roadmap-sticky {
+      position: sticky;
+      top: 104px;
+    }
+    .roadmap-summary-pills {
+      display: grid;
+      gap: 10px;
+      margin-top: 24px;
+    }
+    .roadmap-summary-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      padding: 13px 15px;
+      border-radius: 14px;
+      background: #F8FAFC;
+      border: 1px solid var(--border);
+    }
+    .roadmap-summary-badge {
+      flex-shrink: 0;
+      padding: 3px 9px;
+      border-radius: 999px;
+      background: var(--brand-soft);
+      color: var(--brand);
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      margin-top: 1px;
+    }
+    .roadmap-summary-item span {
+      font-size: 13px;
+      color: var(--ink-muted);
+      line-height: 1.45;
+    }
+    .roadmap-timeline {
+      position: relative;
+      padding-left: 34px;
+      display: grid;
+      gap: 24px;
+    }
+    .roadmap-timeline::before {
+      content: "";
+      position: absolute;
+      left: 9px;
+      top: 18px;
+      bottom: 18px;
+      width: 2px;
+      background: linear-gradient(180deg, #2563EB 0%, #38BDF8 55%, rgba(37, 99, 235, 0.22) 100%);
+      border-radius: 999px;
+    }
+    .roadmap-card {
+      position: relative;
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 22px;
+      padding: 28px 28px 26px;
+      box-shadow: var(--shadow-sm);
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .roadmap-card:hover {
+      border-color: rgba(37, 99, 235, 0.45);
+      box-shadow: var(--shadow-md);
+    }
+    .roadmap-card::before {
+      content: "";
+      position: absolute;
+      left: -32px;
+      top: 30px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      background: #2563EB;
+      border: 3px solid #FFFFFF;
+      box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.22);
+    }
+    .roadmap-card-top {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px 12px;
+      margin-bottom: 12px;
+    }
+    .roadmap-time {
+      font-family: var(--font-mono);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      color: #2563EB;
+      text-transform: uppercase;
+    }
+    .roadmap-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 6px;
+    }
+    .roadmap-pill {
+      padding: 4px 10px;
+      border-radius: 999px;
+      background: #EFF6FF;
+      border: 1px solid #BFDBFE;
+      color: #1E40AF;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 600;
+      white-space: nowrap;
+    }
+    .roadmap-card h3 {
+      font-size: 20px;
+      font-weight: 800;
+      line-height: 1.3;
+      letter-spacing: -0.02em;
+      color: var(--ink);
+      margin-bottom: 14px;
+    }
+    .roadmap-actions {
+      list-style: none;
+      display: grid;
+      gap: 10px;
+      margin-bottom: 18px;
+    }
+    .roadmap-actions li {
+      position: relative;
+      padding-left: 18px;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      line-height: 1.6;
+    }
+    .roadmap-actions li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 9px;
+      width: 6px;
+      height: 6px;
+      border-radius: 50%;
+      background: #2563EB;
+    }
+    .roadmap-actions li strong {
+      color: var(--ink);
+      font-weight: 700;
+    }
+    .roadmap-deliverable {
+      padding: 14px 16px;
+      border-radius: 14px;
+      background: linear-gradient(135deg, rgba(37, 99, 235, 0.06), rgba(56, 189, 248, 0.08));
+      border: 1px solid rgba(37, 99, 235, 0.22);
+      border-left: 4px solid #2563EB;
+    }
+    .roadmap-deliverable-lbl {
+      display: block;
+      font-family: var(--font-mono);
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: #1D4ED8;
+      margin-bottom: 4px;
+    }
+    .roadmap-deliverable p {
+      font-size: 14px;
+      font-weight: 600;
+      color: var(--ink);
+      line-height: 1.55;
+    }
+
+    /* ============================================================
+       EXECUTIVE FAQ ACCORDION
+       ============================================================ */
+    .faq-section {
+      background: #F8FAFC;
+      border-top: 1px solid var(--border);
+      overflow: clip;
+    }
+    .faq-grid {
+      display: grid;
+      grid-template-columns: 0.75fr 1.25fr;
+      gap: 52px;
+      align-items: start;
+    }
+    .faq-aside {
+      position: sticky;
+      top: 104px;
+    }
+    .faq-aside .sec-desc {
+      margin-bottom: 24px;
+    }
+    .faq-list {
+      display: grid;
+      gap: 14px;
+    }
+    .faq-item {
+      background: #FFFFFF;
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      transition: border-color 0.25s ease, box-shadow 0.25s ease;
+    }
+    .faq-item:hover,
+    .faq-item.open {
+      border-color: var(--brand);
+      box-shadow: 0 10px 28px rgba(37, 99, 235, 0.08);
+    }
+    .faq-trigger {
+      width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 22px;
+      text-align: left;
+      font-size: 16px;
+      font-weight: 700;
+      color: var(--ink);
+      line-height: 1.4;
+    }
+    .faq-icon {
+      flex-shrink: 0;
+      width: 30px;
+      height: 30px;
+      border-radius: 50%;
+      background: var(--bg-soft);
+      border: 1px solid var(--border);
+      display: grid;
+      place-items: center;
+      font-family: var(--font-mono);
+      font-size: 18px;
+      font-weight: 500;
+      line-height: 1;
+      color: var(--ink-muted);
+      transition: transform 0.28s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+    }
+    .faq-item.open .faq-icon {
+      transform: rotate(45deg);
+      background: var(--brand-soft);
+      border-color: var(--brand-glow);
+      color: var(--brand);
+    }
+    .faq-answer-wrap {
+      display: grid;
+      grid-template-rows: 0fr;
+      transition: grid-template-rows 0.28s ease;
+    }
+    .faq-item.open .faq-answer-wrap {
+      grid-template-rows: 1fr;
+    }
+    .faq-answer-inner {
+      overflow: hidden;
+    }
+    .faq-answer-inner p {
+      padding: 0 22px 22px;
+      font-size: 14.5px;
+      color: var(--ink-muted);
+      line-height: 1.7;
+    }
+
     /* CONTACT SECTION */
     .contact-section {
       background: #FFFFFF;
@@ -1501,9 +1771,11 @@
 
     /* Responsive */
     @media (max-width: 980px) {
-      .hero-grid, .case-summary-grid, .personal-grid, .contact-box, .modal-panel {
+      .hero-grid, .case-summary-grid, .personal-grid, .roadmap-grid, .faq-grid, .contact-box, .modal-panel {
         grid-template-columns: 1fr;
       }
+      .roadmap-sticky, .faq-aside { position: static; top: auto; }
+      .roadmap-grid, .faq-grid { gap: 32px; }
       .kpi-grid, .pipeline-grid { grid-template-columns: repeat(2, 1fr); }
       .phone-grid { grid-template-columns: repeat(2, 1fr); }
       .side-rail { display: none; }
@@ -1593,9 +1865,29 @@
       .navbar { padding: 10px 14px; }
       .seoul-dark-stage { padding: 28px 18px; }
       .contact-box { padding: 32px 22px; }
+      .roadmap-timeline { padding-left: 24px; gap: 18px; }
+      .roadmap-timeline::before { left: 6px; }
+      .roadmap-card { padding: 22px 18px; }
+      .roadmap-card::before { left: -24px; top: 24px; width: 12px; height: 12px; }
+      .faq-trigger { padding: 17px 18px; font-size: 15px; }
+      .faq-answer-inner p { padding: 0 18px 18px; font-size: 14px; }
     }
     @media (max-width: 480px) {
-      #printBtn { display: none; }
+      .navbar { padding: 9px 12px; }
+      .nav-inner { gap: 8px; }
+      .nav-brand { font-size: 13.5px; gap: 6px; }
+      .brand-monogram { width: 32px; height: 32px; font-size: 12px; border-radius: 9px; }
+      .nav-actions { gap: 6px; }
+      .lang-toggle { padding: 2px; }
+      .lang-btn { padding: 4px 7px; font-size: 11px; }
+      .nav-actions .btn-outline,
+      .nav-actions .btn-primary {
+        padding: 7px 10px;
+        font-size: 11.5px;
+      }
+      .cv-label-full { display: none; }
+      .cv-label-short { display: inline; }
+      .filter-bar { top: 55px; }
       .float-badge { padding: 11px 12px; }
       .float-badge .fb-num { font-size: 15px; }
       .float-badge .fb-lbl { font-size: 10.5px; line-height: 1.35; }
@@ -1606,6 +1898,8 @@
       .navbar, .scroll-progress-wrap, .side-rail, .filter-bar, .wave-canvas, .kinetic-bg, .orbit-svg, .modal-backdrop, .drawer-backdrop, .subtle-gear {
         display: none !important;
       }
+      .roadmap-sticky, .faq-aside { position: static !important; }
+      .faq-answer-wrap { grid-template-rows: 1fr !important; }
       section { padding: 36px 0 !important; break-inside: avoid; }
       body { background: #FFFFFF !important; }
     }
@@ -1632,13 +1926,15 @@
           <span>▾</span>
         </button>
         <div class="chapter-menu" id="chapterMenu">
-          <button class="chapter-menu-item" data-jump="#hero"><span>01. Tổng quan & KPI</span><span class="chapter-swatch" style="background:#2563EB"></span></button>
-          <button class="chapter-menu-item" data-jump="#competencies"><span>02. Năng lực cốt lõi</span><span class="chapter-swatch" style="background:#2563EB"></span></button>
-          <button class="chapter-menu-item" data-jump="#seoul-center"><span>03. Seoul Center (Ads)</span><span class="chapter-swatch" style="background:#D81B60"></span></button>
-          <button class="chapter-menu-item" data-jump="#sendora"><span>04. Sendora / Asatek</span><span class="chapter-swatch" style="background:#0D9488"></span></button>
-          <button class="chapter-menu-item" data-jump="#arnold"><span>05. Arnold Local Brand</span><span class="chapter-swatch" style="background:#16A34A"></span></button>
-          <button class="chapter-menu-item" data-jump="#personal"><span>06. @quengvau & Đào tạo</span><span class="chapter-swatch" style="background:#FE2C55"></span></button>
-          <button class="chapter-menu-item" data-jump="#contact"><span>07. Liên hệ</span><span class="chapter-swatch" style="background:#2563EB"></span></button>
+          <button class="chapter-menu-item" data-jump="#hero"><span data-i18n="ch_1">01. Tổng quan & KPI</span><span class="chapter-swatch" style="background:#2563EB"></span></button>
+          <button class="chapter-menu-item" data-jump="#competencies"><span data-i18n="ch_2">02. Năng lực cốt lõi</span><span class="chapter-swatch" style="background:#2563EB"></span></button>
+          <button class="chapter-menu-item" data-jump="#seoul-center"><span data-i18n="ch_3">03. Seoul Center (Ads)</span><span class="chapter-swatch" style="background:#D81B60"></span></button>
+          <button class="chapter-menu-item" data-jump="#sendora"><span data-i18n="ch_4">04. Sendora / Asatek</span><span class="chapter-swatch" style="background:#0D9488"></span></button>
+          <button class="chapter-menu-item" data-jump="#arnold"><span data-i18n="ch_5">05. Arnold Local Brand</span><span class="chapter-swatch" style="background:#16A34A"></span></button>
+          <button class="chapter-menu-item" data-jump="#personal"><span data-i18n="ch_6">06. @quengvau & Đào tạo</span><span class="chapter-swatch" style="background:#FE2C55"></span></button>
+          <button class="chapter-menu-item" data-jump="#roadmap-60d"><span data-i18n="ch_7">07. Lộ trình 60 ngày</span><span class="chapter-swatch" style="background:#2563EB"></span></button>
+          <button class="chapter-menu-item" data-jump="#faq"><span data-i18n="ch_8">08. Câu hỏi thường gặp</span><span class="chapter-swatch" style="background:#2563EB"></span></button>
+          <button class="chapter-menu-item" data-jump="#contact"><span data-i18n="ch_9">09. Liên hệ</span><span class="chapter-swatch" style="background:#2563EB"></span></button>
         </div>
       </div>
 
@@ -1648,7 +1944,10 @@
           <button class="lang-btn active" data-lang="vi" type="button">VI</button>
           <button class="lang-btn" data-lang="en" type="button">EN</button>
         </div>
-        <button class="btn-outline" id="printBtn" type="button" data-i18n="nav_print">In / PDF</button>
+        <button class="btn-outline" id="printBtn" type="button">
+          <span class="cv-label-full" data-i18n="nav_print">Tải CV (PDF)</span>
+          <span class="cv-label-short">CV PDF</span>
+        </button>
         <a href="#contact" class="btn-primary" data-i18n="nav_contact">Liên hệ</a>
       </div>
     </div>
@@ -1662,6 +1961,8 @@
     <a href="#sendora" class="rail-dot" data-section="sendora" data-label="Sendora"></a>
     <a href="#arnold" class="rail-dot" data-section="arnold" data-label="Arnold"></a>
     <a href="#personal" class="rail-dot" data-section="personal" data-label="@quengvau"></a>
+    <a href="#roadmap-60d" class="rail-dot" data-section="roadmap-60d" data-label="Lộ trình 60 ngày"></a>
+    <a href="#faq" class="rail-dot" data-section="faq" data-label="FAQ"></a>
     <a href="#contact" class="rail-dot" data-section="contact" data-label="Liên hệ"></a>
   </aside>
 
@@ -1677,22 +1978,22 @@
     <div class="container">
       <div class="hero-grid">
         <div>
-          <span class="eyebrow" data-i18n="hero_eyebrow">CREATIVE ADS & MARKETING LEADER • 2026</span>
+          <span class="eyebrow" data-i18n="hero_eyebrow">MARKETING LEADER & MANAGER • 2026</span>
           <h1 class="hero-title" data-i18n="hero_title">
-            Dẫn dắt đội ngũ sáng tạo bằng <span class="serif-accent">Dữ liệu & AI</span> để scale ngân sách tiền tỷ.
+            Xây dựng hệ thống Marketing thực chiến bằng <span class="serif-accent">Dữ liệu & AI</span> — tối ưu tăng trưởng toàn phễu.
           </h1>
           <p class="hero-subtitle" data-i18n="hero_desc">
-            Tôi là <strong>Nguyễn Bá Minh Quang</strong> — Creative Ads & Marketing Leader với hơn <strong>6 năm kinh nghiệm thực chiến</strong> trong Performance Advertising (Meta Ads, TikTok) & Content Marketing. Hiện dẫn dắt team Creative Ads 7 nhân sự tại Hệ thống Thẩm mỹ viện Seoul Center, định hướng phát triển lên vị trí <strong>Creative Ads & Marketing Manager</strong>.
+            Tôi là <strong>Nguyễn Bá Minh Quang</strong> — <strong>Marketing Leader / Manager</strong> với hơn <strong>6 năm kinh nghiệm thực chiến</strong> xuyên suốt từ điều hành kinh doanh (Founder), quản trị Marketing đa kênh (Brand, Social, SEO, Media, E-commerce, Performance Ads) đến dẫn dắt đội ngũ sáng tạo gánh 1.5 tỷ/tháng ngân sách quảng cáo.
           </p>
           <div class="hero-chips">
-            <span class="chip">Meta Ads & TikTok Performance</span>
-            <span class="chip">Beauty & Aesthetic Specialist</span>
-            <span class="chip">AI Content Pipeline</span>
-            <span class="chip">Source Production Lead</span>
+            <span class="chip">Full-Funnel Strategy</span>
+            <span class="chip">Multi-Channel & CRM</span>
+            <span class="chip">Team & Budget (CIR)</span>
+            <span class="chip">AI Marketing Automation</span>
           </div>
           <div class="hero-cta-row">
-            <a href="#seoul-center" class="btn-primary" data-i18n="hero_cta_cases">Xem Case Studies →</a>
-            <a href="#contact" class="btn-outline" data-i18n="hero_cta_talk">Trao đổi cơ hội hợp tác</a>
+            <button type="button" class="btn-primary" id="heroCvBtn" data-i18n="hero_cta_cv">Tải CV (PDF) ↓</button>
+            <a href="#seoul-center" class="btn-outline" data-i18n="hero_cta_cases">Xem Case Studies →</a>
           </div>
         </div>
 
@@ -1703,13 +2004,13 @@
               <div class="portrait-placeholder" id="portraitPlaceholder">
                 <div class="monogram-lg">MQ</div>
                 <div style="font-size:13px; color:#93C5FD; font-family:var(--font-mono);">NGUYỄN BÁ MINH QUANG</div>
-                <div style="font-size:12px; color:#CBD5E1; margin-top:6px;">Leader Creative Ads • TP.HCM</div>
+                <div style="font-size:12px; color:#CBD5E1; margin-top:6px;">Marketing Leader / Manager • TP.HCM</div>
               </div>
               <img id="portraitImg" class="portrait-img" src="" alt="Nguyễn Bá Minh Quang" style="display:none;" />
               <div class="portrait-gradient-scrim"></div>
               <div class="portrait-caption">
                 <strong>Nguyễn Bá Minh Quang</strong>
-                <span>Creative Ads & Marketing Leader</span>
+                <span>Marketing Leader / Manager</span>
               </div>
             </div>
 
@@ -2123,19 +2424,203 @@
   </section>
 
   <!-- ============================================================
+       60-DAY PROBATION IMPACT ROADMAP (COBALT BLUE)
+       ============================================================ -->
+  <section id="roadmap-60d" class="roadmap-section" data-theme="cobalt" data-chapter-vi="07 / LỘ TRÌNH 60 NGÀY" data-chapter-en="07 / 60-DAY IMPACT">
+    <div class="container">
+      <div class="roadmap-grid">
+        <div class="roadmap-sticky">
+          <span class="eyebrow" data-i18n="rm_eyebrow">60-DAY PROBATION IMPACT</span>
+          <h2 class="sec-title" data-i18n="rm_title">Lộ trình tạo giá trị toàn diện trong 2 Tháng Thử việc</h2>
+          <p class="sec-desc" data-i18n="rm_desc">Kết hợp tư duy tổng quan của một Marketing Manager (Kinh doanh, Thương hiệu, Đa kênh, Nhân sự & CIR) với tốc độ triển khai bằng AI — chỉ cần 2–4 tuần để kiểm toán 360° & chuẩn hóa bộ máy, dành trọn tháng 2 cho chiến dịch tổng lực và tối ưu CIR.</p>
+          <div class="roadmap-summary-pills">
+            <div class="roadmap-summary-item">
+              <div class="roadmap-summary-badge">W1–W4</div>
+              <span data-i18n="rm_sum_1">Kiểm toán 360°, cắt chi phí lãng phí, chuẩn hóa SOP đa kênh & đưa AI vào vận hành toàn phòng.</span>
+            </div>
+            <div class="roadmap-summary-item">
+              <div class="roadmap-summary-badge">W5–W8</div>
+              <span data-i18n="rm_sum_2">Triển khai chiến dịch tổng lực, tối ưu chuyển đổi (CRO/Retention), kiểm soát chặt CIR & chuyển giao tự chủ đội ngũ.</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="roadmap-timeline">
+          <!-- Phase 1 -->
+          <article class="roadmap-card">
+            <div class="roadmap-card-top">
+              <span class="roadmap-time" data-i18n="rm1_time">TUẦN 01–02 (Ngày 01–14)</span>
+              <div class="roadmap-pills">
+                <span class="roadmap-pill" data-i18n="rm1_tag1">P&amp;L &amp; Thương hiệu</span>
+                <span class="roadmap-pill" data-i18n="rm1_tag2">Phễu &amp; Sales</span>
+                <span class="roadmap-pill" data-i18n="rm1_tag3">Nhân sự &amp; CIR</span>
+              </div>
+            </div>
+            <h3 data-i18n="rm1_title">Kiểm toán 360°: Kinh doanh, Thương hiệu &amp; Nhân sự</h3>
+            <ul class="roadmap-actions">
+              <li data-i18n="rm1_a1"><strong>Kinh doanh &amp; Thương hiệu:</strong> Phân tích cơ cấu doanh thu, biên lợi nhuận từng nhóm sản phẩm/dịch vụ, chân dung khách hàng (ICP), USP so với đối thủ và rà soát toàn bộ điểm chạm (Website, Social, Sàn TMĐT, điểm bán).</li>
+              <li data-i18n="rm1_a2"><strong>Phễu chuyển đổi &amp; Sales:</strong> Đọc dữ liệu đa kênh (Paid, Organic, SEO, CRM) và làm việc trực tiếp với Sales/CSKH để khoanh vùng điểm rơi khách hàng từ tiếp cận → tư vấn → chốt đơn → tái mua.</li>
+              <li data-i18n="rm1_a3"><strong>Tổ chức &amp; Ngân sách:</strong> Đánh giá năng lực từng vị trí trong team (Content, Media, Design, Ads, SEO/Social) và rà soát tỷ trọng chi phí Marketing/Doanh thu (CIR) để cắt ngay khoản chi kém hiệu quả.</li>
+            </ul>
+            <div class="roadmap-deliverable">
+              <span class="roadmap-deliverable-lbl" data-i18n="rm_deliv_lbl">Đầu ra cam kết (Deliverable)</span>
+              <p data-i18n="rm1_deliv">Báo cáo chẩn đoán 360° toàn phòng Marketing, danh sách hạng mục cắt lỗ/tối ưu chuyển đổi tức thì và khung chiến lược thống nhất với Ban Giám đốc (BOD).</p>
+            </div>
+          </article>
+
+          <!-- Phase 2 -->
+          <article class="roadmap-card">
+            <div class="roadmap-card-top">
+              <span class="roadmap-time" data-i18n="rm2_time">TUẦN 03–04 (Ngày 15–30)</span>
+              <div class="roadmap-pills">
+                <span class="roadmap-pill" data-i18n="rm2_tag1">Master Plan</span>
+                <span class="roadmap-pill" data-i18n="rm2_tag2">SOP &amp; KPI</span>
+                <span class="roadmap-pill" data-i18n="rm2_tag3">AI &amp; BOD Dashboard</span>
+              </div>
+            </div>
+            <h3 data-i18n="rm2_title">Tái cấu trúc Hệ thống Đa kênh &amp; Tăng tốc bằng AI</h3>
+            <ul class="roadmap-actions">
+              <li data-i18n="rm2_a1"><strong>Hệ sinh thái Đa kênh:</strong> Lập Master Plan theo tháng/quý đồng bộ định vị và thông điệp lõi xuyên suốt Paid Ads, Organic Social, SEO/Landing Page và luồng chăm sóc giữ chân khách cũ (CRM/Zalo OA).</li>
+              <li data-i18n="rm2_a2"><strong>Cơ cấu &amp; Phối hợp:</strong> Sắp xếp lại nhân sự đúng sở trường, chốt JD/KPI từng vị trí gắn mục tiêu kinh doanh và thiết lập SOP phối hợp khép kín Marketing – Sales – CSKH.</li>
+              <li data-i18n="rm2_a3"><strong>AI &amp; Quản trị Dữ liệu:</strong> Ứng dụng AI &amp; Automation vào vận hành toàn phòng (nghiên cứu đối thủ, sản xuất nội dung đa định dạng, theo dõi tiến độ) và dựng Dashboard báo cáo minh bạch theo ngày/tuần cho BOD (CAC, ROAS, CIR, Lead-to-Sale).</li>
+            </ul>
+            <div class="roadmap-deliverable">
+              <span class="roadmap-deliverable-lbl" data-i18n="rm_deliv_lbl">Đầu ra cam kết (Deliverable)</span>
+              <p data-i18n="rm2_deliv">Bộ máy Marketing vận hành theo quy trình chuẩn không phụ thuộc cảm hứng cá nhân, rút ngắn thời gian tung chiến dịch và đo lường rõ hiệu quả từng đồng ngân sách.</p>
+            </div>
+          </article>
+
+          <!-- Phase 3 -->
+          <article class="roadmap-card">
+            <div class="roadmap-card-top">
+              <span class="roadmap-time" data-i18n="rm3_time">THÁNG 02 (Tuần 05–08)</span>
+              <div class="roadmap-pills">
+                <span class="roadmap-pill" data-i18n="rm3_tag1">IMC &amp; Tăng trưởng</span>
+                <span class="roadmap-pill" data-i18n="rm3_tag2">CRO &amp; Retention</span>
+                <span class="roadmap-pill" data-i18n="rm3_tag3">Đào tạo tự chủ</span>
+              </div>
+            </div>
+            <h3 data-i18n="rm3_title">Chiến dịch Tổng lực, Tối ưu CIR &amp; Tự chủ Đội ngũ</h3>
+            <ul class="roadmap-actions">
+              <li data-i18n="rm3_a1"><strong>Chiến dịch &amp; Tăng trưởng Đa kênh:</strong> Triển khai chiến dịch thúc đẩy doanh số trọng điểm; phân bổ ngân sách vào các kênh hiệu quả nhất, kết hợp Paid kéo khách mới song song Organic &amp; CRM để tăng tỷ lệ khách quay lại (CLV).</li>
+              <li data-i18n="rm3_a2"><strong>Tối ưu Chuyển đổi (CRO) &amp; Ngân sách:</strong> Liên tục tối ưu trải nghiệm điểm chạm (Landing Page, gian hàng, kịch bản phản hồi phối hợp cùng Sales) để hạ chi phí tìm khách và giữ tỷ trọng CIR trong ngưỡng an toàn.</li>
+              <li data-i18n="rm3_a3"><strong>Phát triển Đội ngũ:</strong> Đào tạo nội bộ nâng tư duy kinh doanh và kỹ năng ứng dụng AI để từng vị trí chủ động gánh KPI, hoàn thiện lộ trình mở rộng cho các quý tiếp theo.</li>
+            </ul>
+            <div class="roadmap-deliverable">
+              <span class="roadmap-deliverable-lbl" data-i18n="rm_deliv_lbl">Đầu ra cam kết (Deliverable)</span>
+              <p data-i18n="rm3_deliv">Kết thúc 2 tháng thử việc bằng số liệu tăng trưởng thực tế, chi phí CIR được kiểm soát chặt và đội ngũ Marketing vận hành tự chủ, sẵn sàng mở rộng quy mô.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       EXECUTIVE FAQ ACCORDION (COBALT BLUE)
+       ============================================================ -->
+  <section id="faq" class="faq-section" data-theme="cobalt" data-chapter-vi="08 / CÂU HỎI THƯỜNG GẶP" data-chapter-en="08 / EXECUTIVE FAQ">
+    <div class="container">
+      <div class="faq-grid">
+        <div class="faq-aside">
+          <span class="eyebrow" data-i18n="faq_eyebrow">EXECUTIVE FAQ</span>
+          <h2 class="sec-title" data-i18n="faq_title">Giải đáp nhanh cho CEO, CMO &amp; HR</h2>
+          <p class="sec-desc" data-i18n="faq_desc">Những câu hỏi trọng tâm về phong cách lãnh đạo, tốc độ dựng hệ thống, kiểm soát CIR và cách phối hợp trực tiếp với BOD &amp; đội ngũ Sales.</p>
+          <a href="https://zalo.me/0369979899" target="_blank" rel="noopener" class="btn-primary" data-i18n="faq_zalo_cta">Nhắn Zalo nhanh: 0369 97 98 99</a>
+        </div>
+
+        <div class="faq-list" id="faqList">
+          <div class="faq-item open">
+            <button class="faq-trigger" type="button" aria-expanded="true">
+              <span data-i18n="faq1_q">Tỷ lệ Quản lý (Management) và Thực chiến (Hands-on) của Quang ra sao?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq1_a">Khoảng 60% Chiến lược &amp; Quản trị – 40% Thực chiến. Trực tiếp hoạch định phễu Marketing, phân bổ ngân sách, điều phối đa chức năng (Brand, Content, Media, Ads, SEO/Social) và sẵn sàng đọc số liệu, trực tiếp cầm test khi cần để bám sát thị trường — không làm thay nhân sự mà xây quy trình để team tự chạy vững.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span data-i18n="faq2_q">Mất bao lâu để Quang dựng xong hệ thống và AI Pipeline sau khi nhận việc?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq2_a">Chỉ 2–4 tuần để hoàn tất kiểm toán 360°, chuẩn hóa SOP đa kênh và đưa AI vào tăng tốc vận hành toàn phòng. Nhờ đó, ngay trong tháng thứ 2 của kỳ thử việc, doanh nghiệp đã bước vào giai đoạn triển khai chiến dịch tổng lực và tối ưu CIR thay vì chờ hết 3 tháng mới có quy trình.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span data-i18n="faq3_q">Quang xử lý bài toán chi phí Ads tăng và phụ thuộc quảng cáo như thế nào?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq3_a">Không dồn toàn bộ trứng vào Paid Ads. Song song với việc tổ chức Kho Source chủ động &amp; AI Pipeline giúp làm mới nội dung liên tục chống Ad Fatigue, tôi đẩy mạnh hệ sinh thái Organic (TikTok/Reels/SEO), tối ưu chuyển đổi điểm chạm (CRO) và khai thác tệp khách cũ (CRM) để kéo giảm tỷ trọng chi phí Marketing trên tổng doanh thu (CIR).</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span data-i18n="faq4_q">Ứng dụng AI tốc độ cao có làm thương hiệu bị "giả" hoặc mất bản sắc không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq4_a">Không, vì AI không thay thế chất liệu thật của thương hiệu. AI được dùng ở khâu phân tích thị trường, gom insight, nhân bản biến thể nội dung và tự động hóa tác vụ lặp lại; còn hình ảnh cốt lõi (chuyên gia, dịch vụ, sản phẩm, trải nghiệm khách hàng) vẫn giữ nguyên bản sắc và độ chân thật để xây niềm tin bền vững.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span data-i18n="faq5_q">Kinh nghiệm mạnh ở Thẩm mỹ &amp; Thiết bị Y khoa có áp dụng sang ngành khác được không?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq5_a">Rất thuận lợi. Thẩm mỹ là ngành cạnh tranh chi phí quảng cáo gắt và siết chính sách Meta/TikTok khắt khe nhất; cộng với kinh nghiệm từng làm Marketing Leader B2B/B2C đa kênh (Sendora) và Founder điều hành P&amp;L/TMĐT ngành thời trang (Arnold), tôi dễ dàng chuyển hóa tư duy hệ thống sang các ngành dịch vụ cao cấp, bán lẻ hoặc E-commerce.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span data-i18n="faq6_q">Cách Quang làm việc với Ban Giám đốc (BOD) và phòng Sales để ra doanh thu thật?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-answer-wrap">
+              <div class="faq-answer-inner">
+                <p data-i18n="faq6_a">Lấy chỉ số kinh doanh (CIR, CAC, chất lượng Lead, tỷ lệ Lead-to-Sale, ROAS, tỷ lệ tái mua) làm ngôn ngữ chung thay vì chỉ báo cáo lượt xem hay cảm tính đẹp – xấu. Duy trì Dashboard minh bạch hàng tuần cho BOD và lấy câu từ chối thật từ đội Sales làm đầu vào tối ưu liên tục thông điệp Marketing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
        CONTACT SECTION (COBALT BLUE)
        ============================================================ -->
-  <section id="contact" class="contact-section" data-theme="cobalt" data-chapter-vi="07 / LIÊN HỆ HỢP TÁC" data-chapter-en="07 / CONTACT">
+  <section id="contact" class="contact-section" data-theme="cobalt" data-chapter-vi="09 / LIÊN HỆ HỢP TÁC" data-chapter-en="09 / CONTACT">
     <div class="container">
       <div class="tilt-card contact-box">
         <div class="glare"></div>
         <div>
           <span class="eyebrow" style="background:rgba(56,189,248,0.16); color:#7DD3FC; border-color:rgba(56,189,248,0.35);">LET'S WORK TOGETHER</span>
-          <h2 data-i18n="contact_title">Sẵn sàng bứt phá hiệu suất Creative Ads cùng doanh nghiệp của bạn.</h2>
-          <p data-i18n="contact_desc">Liên hệ trực tiếp để trao đổi về vị trí Creative Ads Lead / Marketing Manager, hoặc xem thêm báo cáo chiến dịch thực tế trong buổi phỏng vấn.</p>
+          <h2 data-i18n="contact_title">Sẵn sàng xây dựng hệ thống Marketing tăng trưởng bền vững cùng doanh nghiệp của bạn.</h2>
+          <p data-i18n="contact_desc">Liên hệ trực tiếp để trao đổi về vị trí Marketing Leader / Marketing Manager, lộ trình 60 ngày triển khai hoặc xem thêm báo cáo chiến dịch thực tế trong buổi phỏng vấn.</p>
           <div style="display:flex; flex-wrap:wrap; gap:12px;">
-            <a href="tel:0369979899" class="btn-primary" style="background:#2563EB;">Gọi / Zalo: 0369 97 98 99</a>
-            <a href="mailto:miqu1412@gmail.com" class="btn-outline" style="background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.25);">Gửi Email</a>
+            <a href="tel:0369979899" class="btn-primary" style="background:#2563EB;" data-i18n="contact_cta_call">Gọi / Zalo: 0369 97 98 99</a>
+            <a href="mailto:miqu1412@gmail.com" class="btn-outline" style="background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.25);" data-i18n="contact_cta_email">Gửi Email</a>
+            <button type="button" id="contactCvBtn" class="btn-outline" style="background:rgba(255,255,255,0.1); color:#fff; border-color:rgba(255,255,255,0.25);" data-i18n="contact_cta_cv">Tải CV (PDF) ↓</button>
           </div>
         </div>
         <div class="contact-list">
@@ -2163,7 +2648,7 @@
   <!-- FOOTER -->
   <footer>
     <div class="footer-inner">
-      <div>© 2026 <strong>Nguyễn Bá Minh Quang</strong> — Creative Ads & Marketing Leader Portfolio.</div>
+      <div>© 2026 <strong>Nguyễn Bá Minh Quang</strong> — Marketing Leader &amp; Manager Portfolio.</div>
       <div style="display:flex; align-items:center; gap:12px;">
         <span>High-Contrast Brand-Adaptive Edition</span>
         <button class="subtle-gear" id="footerGearBtn" type="button" title="Media Manager (Ctrl+Shift+E)">⚙</button>
@@ -2227,6 +2712,7 @@
     let PORTFOLIO_DATA = {
       portraitUrl: "./assets/avatar.webp",
       workshopUrl: "", // Ví dụ: "./assets/workshop.webp"
+      cvPdfUrl: "./assets/CV-NguyenBaMinhQuang.pdf",
       items: [
         {
           id: "sc-1",
@@ -2352,13 +2838,22 @@
        ============================================================ */
     const I18N = {
       vi: {
-        nav_print: "In / PDF",
+        nav_print: "Tải CV (PDF)",
         nav_contact: "Liên hệ",
-        hero_eyebrow: "CREATIVE ADS & MARKETING LEADER • 2026",
-        hero_title: 'Dẫn dắt đội ngũ sáng tạo bằng <span class="serif-accent">Dữ liệu & AI</span> để scale ngân sách tiền tỷ.',
-        hero_desc: 'Tôi là <strong>Nguyễn Bá Minh Quang</strong> — Creative Ads & Marketing Leader với hơn <strong>6 năm kinh nghiệm thực chiến</strong> trong Performance Advertising (Meta Ads, TikTok) & Content Marketing. Hiện dẫn dắt team Creative Ads 7 nhân sự tại Hệ thống Thẩm mỹ viện Seoul Center, định hướng phát triển lên vị trí <strong>Creative Ads & Marketing Manager</strong>.',
+        ch_1: "01. Tổng quan & KPI",
+        ch_2: "02. Năng lực cốt lõi",
+        ch_3: "03. Seoul Center (Ads)",
+        ch_4: "04. Sendora / Asatek",
+        ch_5: "05. Arnold Local Brand",
+        ch_6: "06. @quengvau & Đào tạo",
+        ch_7: "07. Lộ trình 60 ngày",
+        ch_8: "08. Câu hỏi thường gặp",
+        ch_9: "09. Liên hệ",
+        hero_eyebrow: "MARKETING LEADER & MANAGER • 2026",
+        hero_title: 'Xây dựng hệ thống Marketing thực chiến bằng <span class="serif-accent">Dữ liệu & AI</span> — tối ưu tăng trưởng toàn phễu.',
+        hero_desc: 'Tôi là <strong>Nguyễn Bá Minh Quang</strong> — <strong>Marketing Leader / Manager</strong> với hơn <strong>6 năm kinh nghiệm thực chiến</strong> xuyên suốt từ điều hành kinh doanh (Founder), quản trị Marketing đa kênh (Brand, Social, SEO, Media, E-commerce, Performance Ads) đến dẫn dắt đội ngũ sáng tạo gánh 1.5 tỷ/tháng ngân sách quảng cáo.',
+        hero_cta_cv: "Tải CV (PDF) ↓",
         hero_cta_cases: "Xem Case Studies →",
-        hero_cta_talk: "Trao đổi cơ hội hợp tác",
         fb_budget: "Thành phẩm Team gánh (50%)",
         fb_team: "Quy mô Team Creative Ads",
         unit_b: "Tỷ",
@@ -2401,17 +2896,78 @@
         seoul_stage_s: "Bấm vào từng khung điện thoại để xem Video & phân tích Hook 3s đầu",
         sendora_desc: "<strong>Vai trò: Creative Lead / Marketing Leader (Team 5 nhân sự).</strong> Dẫn dắt đội ngũ gồm Content Social, SEO, Quay Dựng, Thiết Kế và Ads phát triển thương hiệu Thiết bị Thẩm mỹ – Y khoa đa kênh.",
         arnold_desc: "<strong>Vai trò: Founder & Điều hành kinh doanh.</strong> Xây dựng tư duy chủ doanh nghiệp toàn diện từ nghiên cứu sản phẩm, tối ưu phễu sàn TMĐT đến xây kênh TikTok bán hàng trực tiếp.",
-        contact_title: "Sẵn sàng bứt phá hiệu suất Creative Ads cùng doanh nghiệp của bạn.",
-        contact_desc: "Liên hệ trực tiếp để trao đổi về vị trí Creative Ads Lead / Marketing Manager, hoặc xem thêm báo cáo chiến dịch thực tế trong buổi phỏng vấn."
+        rm_eyebrow: "60-DAY PROBATION IMPACT",
+        rm_title: "Lộ trình tạo giá trị toàn diện trong 2 Tháng Thử việc",
+        rm_desc: "Kết hợp tư duy tổng quan của một Marketing Manager (Kinh doanh, Thương hiệu, Đa kênh, Nhân sự & CIR) với tốc độ triển khai bằng AI — chỉ cần 2–4 tuần để kiểm toán 360° & chuẩn hóa bộ máy, dành trọn tháng 2 cho chiến dịch tổng lực và tối ưu CIR.",
+        rm_sum_1: "Kiểm toán 360°, cắt chi phí lãng phí, chuẩn hóa SOP đa kênh & đưa AI vào vận hành toàn phòng.",
+        rm_sum_2: "Triển khai chiến dịch tổng lực, tối ưu chuyển đổi (CRO/Retention), kiểm soát chặt CIR & chuyển giao tự chủ đội ngũ.",
+        rm_deliv_lbl: "Đầu ra cam kết (Deliverable)",
+        rm1_time: "TUẦN 01–02 (Ngày 01–14)",
+        rm1_tag1: "P&amp;L &amp; Thương hiệu",
+        rm1_tag2: "Phễu &amp; Sales",
+        rm1_tag3: "Nhân sự &amp; CIR",
+        rm1_title: "Kiểm toán 360°: Kinh doanh, Thương hiệu &amp; Nhân sự",
+        rm1_a1: "<strong>Kinh doanh &amp; Thương hiệu:</strong> Phân tích cơ cấu doanh thu, biên lợi nhuận từng nhóm sản phẩm/dịch vụ, chân dung khách hàng (ICP), USP so với đối thủ và rà soát toàn bộ điểm chạm (Website, Social, Sàn TMĐT, điểm bán).",
+        rm1_a2: "<strong>Phễu chuyển đổi &amp; Sales:</strong> Đọc dữ liệu đa kênh (Paid, Organic, SEO, CRM) và làm việc trực tiếp với Sales/CSKH để khoanh vùng điểm rơi khách hàng từ tiếp cận → tư vấn → chốt đơn → tái mua.",
+        rm1_a3: "<strong>Tổ chức &amp; Ngân sách:</strong> Đánh giá năng lực từng vị trí trong team (Content, Media, Design, Ads, SEO/Social) và rà soát tỷ trọng chi phí Marketing/Doanh thu (CIR) để cắt ngay khoản chi kém hiệu quả.",
+        rm1_deliv: "Báo cáo chẩn đoán 360° toàn phòng Marketing, danh sách hạng mục cắt lỗ/tối ưu chuyển đổi tức thì và khung chiến lược thống nhất với Ban Giám đốc (BOD).",
+        rm2_time: "TUẦN 03–04 (Ngày 15–30)",
+        rm2_tag1: "Master Plan",
+        rm2_tag2: "SOP &amp; KPI",
+        rm2_tag3: "AI &amp; BOD Dashboard",
+        rm2_title: "Tái cấu trúc Hệ thống Đa kênh &amp; Tăng tốc bằng AI",
+        rm2_a1: "<strong>Hệ sinh thái Đa kênh:</strong> Lập Master Plan theo tháng/quý đồng bộ định vị và thông điệp lõi xuyên suốt Paid Ads, Organic Social, SEO/Landing Page và luồng chăm sóc giữ chân khách cũ (CRM/Zalo OA).",
+        rm2_a2: "<strong>Cơ cấu &amp; Phối hợp:</strong> Sắp xếp lại nhân sự đúng sở trường, chốt JD/KPI từng vị trí gắn mục tiêu kinh doanh và thiết lập SOP phối hợp khép kín Marketing – Sales – CSKH.",
+        rm2_a3: "<strong>AI &amp; Quản trị Dữ liệu:</strong> Ứng dụng AI &amp; Automation vào vận hành toàn phòng (nghiên cứu đối thủ, sản xuất nội dung đa định dạng, theo dõi tiến độ) và dựng Dashboard báo cáo minh bạch theo ngày/tuần cho BOD (CAC, ROAS, CIR, Lead-to-Sale).",
+        rm2_deliv: "Bộ máy Marketing vận hành theo quy trình chuẩn không phụ thuộc cảm hứng cá nhân, rút ngắn thời gian tung chiến dịch và đo lường rõ hiệu quả từng đồng ngân sách.",
+        rm3_time: "THÁNG 02 (Tuần 05–08)",
+        rm3_tag1: "IMC &amp; Tăng trưởng",
+        rm3_tag2: "CRO &amp; Retention",
+        rm3_tag3: "Đào tạo tự chủ",
+        rm3_title: "Chiến dịch Tổng lực, Tối ưu CIR &amp; Tự chủ Đội ngũ",
+        rm3_a1: "<strong>Chiến dịch &amp; Tăng trưởng Đa kênh:</strong> Triển khai chiến dịch thúc đẩy doanh số trọng điểm; phân bổ ngân sách vào các kênh hiệu quả nhất, kết hợp Paid kéo khách mới song song Organic &amp; CRM để tăng tỷ lệ khách quay lại (CLV).",
+        rm3_a2: "<strong>Tối ưu Chuyển đổi (CRO) &amp; Ngân sách:</strong> Liên tục tối ưu trải nghiệm điểm chạm (Landing Page, gian hàng, kịch bản phản hồi phối hợp cùng Sales) để hạ chi phí tìm khách và giữ tỷ trọng CIR trong ngưỡng an toàn.",
+        rm3_a3: "<strong>Phát triển Đội ngũ:</strong> Đào tạo nội bộ nâng tư duy kinh doanh và kỹ năng ứng dụng AI để từng vị trí chủ động gánh KPI, hoàn thiện lộ trình mở rộng cho các quý tiếp theo.",
+        rm3_deliv: "Kết thúc 2 tháng thử việc bằng số liệu tăng trưởng thực tế, chi phí CIR được kiểm soát chặt và đội ngũ Marketing vận hành tự chủ, sẵn sàng mở rộng quy mô.",
+        faq_eyebrow: "EXECUTIVE FAQ",
+        faq_title: "Giải đáp nhanh cho CEO, CMO &amp; HR",
+        faq_desc: "Những câu hỏi trọng tâm về phong cách lãnh đạo, tốc độ dựng hệ thống, kiểm soát CIR và cách phối hợp trực tiếp với BOD &amp; đội ngũ Sales.",
+        faq_zalo_cta: "Nhắn Zalo nhanh: 0369 97 98 99",
+        faq1_q: "Tỷ lệ Quản lý (Management) và Thực chiến (Hands-on) của Quang ra sao?",
+        faq1_a: "Khoảng 60% Chiến lược &amp; Quản trị – 40% Thực chiến. Trực tiếp hoạch định phễu Marketing, phân bổ ngân sách, điều phối đa chức năng (Brand, Content, Media, Ads, SEO/Social) và sẵn sàng đọc số liệu, trực tiếp cầm test khi cần để bám sát thị trường — không làm thay nhân sự mà xây quy trình để team tự chạy vững.",
+        faq2_q: "Mất bao lâu để Quang dựng xong hệ thống và AI Pipeline sau khi nhận việc?",
+        faq2_a: "Chỉ 2–4 tuần để hoàn tất kiểm toán 360°, chuẩn hóa SOP đa kênh và đưa AI vào tăng tốc vận hành toàn phòng. Nhờ đó, ngay trong tháng thứ 2 của kỳ thử việc, doanh nghiệp đã bước vào giai đoạn triển khai chiến dịch tổng lực và tối ưu CIR thay vì chờ hết 3 tháng mới có quy trình.",
+        faq3_q: "Quang xử lý bài toán chi phí Ads tăng và phụ thuộc quảng cáo như thế nào?",
+        faq3_a: "Không dồn toàn bộ trứng vào Paid Ads. Song song với việc tổ chức Kho Source chủ động &amp; AI Pipeline giúp làm mới nội dung liên tục chống Ad Fatigue, tôi đẩy mạnh hệ sinh thái Organic (TikTok/Reels/SEO), tối ưu chuyển đổi điểm chạm (CRO) và khai thác tệp khách cũ (CRM) để kéo giảm tỷ trọng chi phí Marketing trên tổng doanh thu (CIR).",
+        faq4_q: 'Ứng dụng AI tốc độ cao có làm thương hiệu bị "giả" hoặc mất bản sắc không?',
+        faq4_a: "Không, vì AI không thay thế chất liệu thật của thương hiệu. AI được dùng ở khâu phân tích thị trường, gom insight, nhân bản biến thể nội dung và tự động hóa tác vụ lặp lại; còn hình ảnh cốt lõi (chuyên gia, dịch vụ, sản phẩm, trải nghiệm khách hàng) vẫn giữ nguyên bản sắc và độ chân thật để xây niềm tin bền vững.",
+        faq5_q: "Kinh nghiệm mạnh ở Thẩm mỹ &amp; Thiết bị Y khoa có áp dụng sang ngành khác được không?",
+        faq5_a: "Rất thuận lợi. Thẩm mỹ là ngành cạnh tranh chi phí quảng cáo gắt và siết chính sách Meta/TikTok khắt khe nhất; cộng với kinh nghiệm từng làm Marketing Leader B2B/B2C đa kênh (Sendora) và Founder điều hành P&amp;L/TMĐT ngành thời trang (Arnold), tôi dễ dàng chuyển hóa tư duy hệ thống sang các ngành dịch vụ cao cấp, bán lẻ hoặc E-commerce.",
+        faq6_q: "Cách Quang làm việc với Ban Giám đốc (BOD) và phòng Sales để ra doanh thu thật?",
+        faq6_a: "Lấy chỉ số kinh doanh (CIR, CAC, chất lượng Lead, tỷ lệ Lead-to-Sale, ROAS, tỷ lệ tái mua) làm ngôn ngữ chung thay vì chỉ báo cáo lượt xem hay cảm tính đẹp – xấu. Duy trì Dashboard minh bạch hàng tuần cho BOD và lấy câu từ chối thật từ đội Sales làm đầu vào tối ưu liên tục thông điệp Marketing.",
+        contact_title: "Sẵn sàng xây dựng hệ thống Marketing tăng trưởng bền vững cùng doanh nghiệp của bạn.",
+        contact_desc: "Liên hệ trực tiếp để trao đổi về vị trí Marketing Leader / Marketing Manager, lộ trình 60 ngày triển khai hoặc xem thêm báo cáo chiến dịch thực tế trong buổi phỏng vấn.",
+        contact_cta_call: "Gọi / Zalo: 0369 97 98 99",
+        contact_cta_email: "Gửi Email",
+        contact_cta_cv: "Tải CV (PDF) ↓"
       },
       en: {
-        nav_print: "Print / PDF",
+        nav_print: "Download CV",
         nav_contact: "Contact",
-        hero_eyebrow: "CREATIVE ADS & MARKETING LEADER • 2026",
-        hero_title: 'Leading creative teams with <span class="serif-accent">Data & AI</span> to scale multi-billion ad budgets.',
-        hero_desc: 'I am <strong>Nguyen Ba Minh Quang</strong> — Creative Ads & Marketing Leader with <strong>6+ years of hands-on experience</strong> in Performance Advertising (Meta Ads, TikTok) & Content Marketing. Currently leading a 7-member Creative Ads team at Seoul Center Beauty Clinic System, targeting <strong>Creative Ads & Marketing Manager</strong>.',
+        ch_1: "01. Overview & KPI",
+        ch_2: "02. Core Competencies",
+        ch_3: "03. Seoul Center (Ads)",
+        ch_4: "04. Sendora / Asatek",
+        ch_5: "05. Arnold Local Brand",
+        ch_6: "06. @quengvau & Training",
+        ch_7: "07. 60-Day Impact",
+        ch_8: "08. Executive FAQ",
+        ch_9: "09. Contact",
+        hero_eyebrow: "MARKETING LEADER & MANAGER • 2026",
+        hero_title: 'Building full-funnel Marketing systems with <span class="serif-accent">Data & AI</span> for scalable business growth.',
+        hero_desc: 'I am <strong>Nguyen Ba Minh Quang</strong> — a <strong>Marketing Leader / Manager</strong> with <strong>6+ years of hands-on experience</strong> spanning business ownership (Founder), multi-channel Marketing leadership (Brand, Social, SEO, Media, E-commerce, Performance Ads), and leading creative teams supporting 1.5B VND/month in ad spend.',
+        hero_cta_cv: "Download CV (PDF) ↓",
         hero_cta_cases: "Explore Case Studies →",
-        hero_cta_talk: "Let's Connect",
         fb_budget: "Team Ad Spend Share (50%)",
         fb_team: "Creative Ads Team Size",
         unit_b: "B VND",
@@ -2454,8 +3010,60 @@
         seoul_stage_s: "Click any mockup to watch video & inspect the 3-second hook breakdown",
         sendora_desc: "<strong>Role: Creative Lead / Marketing Leader (5-Member Team).</strong> Managed Social, SEO, Video Production, Design, and Paid Ads for an Aesthetic & Medical Equipment brand.",
         arnold_desc: "<strong>Role: Founder & Business Owner.</strong> Built full-funnel founder mindset spanning product positioning, e-commerce optimization, and viral TikTok sales.",
-        contact_title: "Ready to scale high-converting Creative Ads with your team.",
-        contact_desc: "Reach out directly to discuss Creative Ads Lead / Marketing Manager opportunities or review deeper campaign reports live."
+        rm_eyebrow: "60-DAY PROBATION IMPACT",
+        rm_title: "Comprehensive Value Roadmap in 60-Day Probation",
+        rm_desc: "Combining a holistic Marketing Manager perspective (P&L, Brand, Multi-Channel, People & CIR) with AI execution speed — just 2–4 weeks for a full 360° audit & system standardization, dedicating Month 2 entirely to integrated growth campaigns and CIR optimization.",
+        rm_sum_1: "Complete 360° audit, cut inefficient spend, standardize multi-channel SOPs & embed AI across department workflows.",
+        rm_sum_2: "Execute full-scale revenue campaigns, optimize CRO & retention, enforce CIR discipline & build a self-sufficient team.",
+        rm_deliv_lbl: "Committed Deliverable",
+        rm1_time: "WEEK 01–02 (Day 01–14)",
+        rm1_tag1: "P&amp;L &amp; Brand",
+        rm1_tag2: "Funnel &amp; Sales",
+        rm1_tag3: "Team &amp; CIR",
+        rm1_title: "360° Audit: Business, Brand &amp; Organization",
+        rm1_a1: "<strong>Business &amp; Brand:</strong> Analyze revenue mix, margins by product/service line, Ideal Customer Profile (ICP), competitive USP, and audit every brand touchpoint (Website, Social, E-commerce, POS).",
+        rm1_a2: "<strong>Conversion Funnel &amp; Sales:</strong> Inspect cross-channel data (Paid, Organic, SEO, CRM) and partner directly with Sales/CS to pinpoint drop-offs from awareness → consultation → close → repeat purchase.",
+        rm1_a3: "<strong>Organization &amp; Budget:</strong> Assess capabilities across every team role (Content, Media, Design, Ads, SEO/Social) and audit Marketing Cost-to-Revenue ratio (CIR) to immediately cut underperforming spend.",
+        rm1_deliv: "360° Marketing diagnostic report, quick-win cost-cutting & conversion fixes, and a BOD-aligned strategic growth framework.",
+        rm2_time: "WEEK 03–04 (Day 15–30)",
+        rm2_tag1: "Master Plan",
+        rm2_tag2: "SOP &amp; KPI",
+        rm2_tag3: "AI &amp; BOD Dashboard",
+        rm2_title: "Multi-Channel Restructure &amp; AI Acceleration",
+        rm2_a1: "<strong>Multi-Channel Ecosystem:</strong> Establish monthly/quarterly Master Plan aligning core positioning and messaging across Paid Ads, Organic Social, SEO/Landing Pages, and retention flows (CRM/Zalo OA).",
+        rm2_a2: "<strong>Structure &amp; Alignment:</strong> Realign team strengths, finalize revenue-linked JDs/KPIs per role, and institute closed-loop Marketing – Sales – CS operating SOPs.",
+        rm2_a3: "<strong>AI &amp; Data Governance:</strong> Embed AI &amp; Automation across department operations (competitor tracking, multi-format content production, workflow monitoring) and deploy transparent daily/weekly BOD Dashboards (CAC, ROAS, CIR, Lead-to-Sale).",
+        rm2_deliv: "A process-driven Marketing engine independent of ad-hoc inspiration, accelerating campaign time-to-market with full budget accountability.",
+        rm3_time: "MONTH 02 (Week 05–08)",
+        rm3_tag1: "IMC &amp; Growth",
+        rm3_tag2: "CRO &amp; Retention",
+        rm3_tag3: "Team Autonomy",
+        rm3_title: "Full-Scale Campaigns, CIR Optimization &amp; Team Autonomy",
+        rm3_a1: "<strong>Integrated Growth Campaigns:</strong> Launch core revenue-driving campaigns; allocate budget toward highest-yield channels while pairing Paid acquisition with Organic &amp; CRM to lift repeat purchase rate (CLV).",
+        rm3_a2: "<strong>Conversion (CRO) &amp; Budget Control:</strong> Continuously optimize key touchpoints (Landing Pages, storefronts, Sales response scripts) to lower acquisition costs and hold CIR strictly within target guardrails.",
+        rm3_a3: "<strong>Capability Building:</strong> Upskill internal staff in commercial thinking and applied AI so each function owns its KPIs autonomously, finalizing the multi-quarter scaling roadmap.",
+        rm3_deliv: "Conclude the 60-day probation with verified revenue growth, disciplined CIR control, and a self-sufficient Marketing team ready to scale.",
+        faq_eyebrow: "EXECUTIVE FAQ",
+        faq_title: "Quick Answers for CEOs, CMOs &amp; HR",
+        faq_desc: "Direct answers on leadership balance, speed of system buildout, CIR discipline, and cross-functional alignment with BOD &amp; Sales.",
+        faq_zalo_cta: "Quick Zalo: 0369 97 98 99",
+        faq1_q: "What is Quang's balance between Management and Hands-on execution?",
+        faq1_a: "Roughly 60% Strategy &amp; Management – 40% Hands-on. I directly architect the full Marketing funnel, allocate budgets, orchestrate cross-functional specialists (Brand, Content, Media, Ads, SEO/Social), and dive into live data or campaign tests whenever needed — never micromanaging, but building systems so the team executes reliably.",
+        faq2_q: "How long does it take to build the Marketing system and AI Pipeline after joining?",
+        faq2_a: "Only 2–4 weeks to complete the 360° audit, standardize multi-channel SOPs, and embed AI across department operations. As a result, by Month 2 of probation the business is already running full-scale growth campaigns and optimizing CIR instead of waiting three months just to get processes in place.",
+        faq3_q: "How do you tackle rising ad costs and over-reliance on paid advertising?",
+        faq3_a: "Never put all eggs in Paid Ads. Alongside a structured Raw Source Library and AI Pipeline to continuously refresh creatives against Ad Fatigue, I build out Organic ecosystems (TikTok/Reels/SEO), optimize touchpoint conversion rates (CRO), and monetize existing customers (CRM) to drive down overall Marketing Cost-to-Revenue (CIR).",
+        faq4_q: "Does high-speed AI adoption make the brand feel artificial or dilute its identity?",
+        faq4_a: "No — AI never replaces authentic brand assets. AI accelerates market analysis, insight synthesis, content variant iteration, and repetitive operations, while core brand proof (specialists, real services, products, customer stories) stays 100% genuine to build lasting trust.",
+        faq5_q: "Can deep Aesthetics &amp; Medical Device experience transfer cleanly to other industries?",
+        faq5_a: "Seamless transfer. Aesthetics is among the fiercest arenas for ad auction costs and Meta/TikTok policy enforcement; paired with multi-channel B2B/B2C leadership (Sendora) and Founder-level P&amp;L/E-commerce execution in fashion (Arnold), my systems mindset translates smoothly to premium services, retail, and E-commerce.",
+        faq6_q: "How do you collaborate with the Board (BOD) and Sales to deliver real revenue?",
+        faq6_a: "I speak the language of business metrics — CIR, CAC, Lead Quality, Lead-to-Sale conversion, ROAS, and Repeat Rate — rather than vanity views or subjective taste. I maintain transparent weekly BOD dashboards and feed real objections from the Sales floor directly back into Marketing messaging.",
+        contact_title: "Ready to build a scalable, full-funnel Marketing engine with your business.",
+        contact_desc: "Reach out directly to discuss Marketing Leader / Marketing Manager opportunities, my 60-day execution roadmap, or review full campaign dashboards live.",
+        contact_cta_call: "Call / Zalo: 0369 97 98 99",
+        contact_cta_email: "Send Email",
+        contact_cta_cv: "Download CV (PDF) ↓"
       }
     };
 
@@ -2876,7 +3484,50 @@
       };
     });
 
-    document.getElementById("printBtn").onclick = () => window.print();
+    async function handleDownloadCV() {
+      const url = (PORTFOLIO_DATA.cvPdfUrl || "").trim();
+      if (url) {
+        try {
+          const res = await fetch(url, { method: "HEAD" });
+          if (res.ok) {
+            const a = document.createElement("a");
+            a.href = url;
+            a.target = "_blank";
+            a.rel = "noopener";
+            document.body.appendChild(a);
+            a.click();
+            a.remove();
+            return;
+          }
+        } catch (err) {
+          // Fallback to clean print PDF when offline or local file://
+        }
+      }
+      window.print();
+    }
+
+    document.getElementById("printBtn").onclick = () => handleDownloadCV();
+    const heroCvBtn = document.getElementById("heroCvBtn");
+    if (heroCvBtn) heroCvBtn.onclick = () => handleDownloadCV();
+    const contactCvBtn = document.getElementById("contactCvBtn");
+    if (contactCvBtn) contactCvBtn.onclick = () => handleDownloadCV();
+
+    /* Executive FAQ Accordion */
+    document.querySelectorAll(".faq-trigger").forEach(btn => {
+      btn.onclick = () => {
+        const item = btn.closest(".faq-item");
+        const isOpen = item.classList.contains("open");
+        document.querySelectorAll(".faq-item").forEach(other => {
+          other.classList.remove("open");
+          const otherBtn = other.querySelector(".faq-trigger");
+          if (otherBtn) otherBtn.setAttribute("aria-expanded", "false");
+        });
+        if (!isOpen) {
+          item.classList.add("open");
+          btn.setAttribute("aria-expanded", "true");
+        }
+      };
+    });
 
     /* ============================================================
        HIDDEN MEDIA MANAGER DRAWER (?edit=1 / Ctrl+Shift+E / Gear)
@@ -2903,7 +3554,7 @@
       const body = document.getElementById("drawerFormBody");
       body.innerHTML = `
         <div class="drawer-card">
-          <strong>1. Ảnh Cá Nhân & Workshop</strong>
+          <strong>1. Ảnh Cá Nhân, Workshop &amp; File CV PDF</strong>
           <div class="field-group">
             <label>Link ảnh chân dung (ví dụ: ./assets/avatar.webp)</label>
             <input type="text" id="inpPortrait" value="${PORTFOLIO_DATA.portraitUrl || ""}" placeholder="./assets/avatar.webp hoặc URL ảnh" />
@@ -2911,6 +3562,10 @@
           <div class="field-group">
             <label>Link ảnh Workshop Seoul Academy</label>
             <input type="text" id="inpWorkshop" value="${PORTFOLIO_DATA.workshopUrl || ""}" placeholder="./assets/workshop.webp hoặc URL ảnh" />
+          </div>
+          <div class="field-group">
+            <label>Đường dẫn file CV PDF (ví dụ: ./assets/CV-NguyenBaMinhQuang.pdf)</label>
+            <input type="text" id="inpCvPdf" value="${PORTFOLIO_DATA.cvPdfUrl || ""}" placeholder="./assets/CV-NguyenBaMinhQuang.pdf hoặc URL PDF" />
           </div>
         </div>
         ${PORTFOLIO_DATA.items.map((item, idx) => `
@@ -2950,6 +3605,9 @@
       document.getElementById("inpWorkshop").oninput = (e) => {
         PORTFOLIO_DATA.workshopUrl = e.target.value.trim();
         renderAllMedia();
+      };
+      document.getElementById("inpCvPdf").oninput = (e) => {
+        PORTFOLIO_DATA.cvPdfUrl = e.target.value.trim();
       };
       body.querySelectorAll("[data-idx]").forEach(inp => {
         inp.oninput = (e) => {
