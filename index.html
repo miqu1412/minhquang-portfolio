@@ -630,8 +630,17 @@
     .competencies-section { background: var(--bg-soft); }
     .comp-grid {
       display: grid;
-      grid-template-columns: repeat(2, 1fr);
       gap: 22px;
+    }
+    .comp-row {
+      display: grid;
+      gap: 22px;
+    }
+    .comp-row.row-1 {
+      grid-template-columns: 1.15fr 0.85fr;
+    }
+    .comp-row.row-2 {
+      grid-template-columns: 0.85fr 1.15fr;
     }
     .tilt-card {
       position: relative;
@@ -657,6 +666,8 @@
       padding: 30px;
       box-shadow: var(--shadow-sm);
       overflow: hidden;
+      display: flex;
+      flex-direction: column;
     }
     .comp-card::before {
       content: "";
@@ -696,8 +707,20 @@
     .comp-card h3 {
       font-size: 20px;
       font-weight: 800;
-      margin-bottom: 10px;
+      margin-bottom: 12px;
       letter-spacing: -0.02em;
+      line-height: 1.3;
+    }
+    .comp-value {
+      background: #EFF6FF;
+      border-left: 3px solid #2563EB;
+      border-radius: 0 10px 10px 0;
+      padding: 9px 12px;
+      margin-bottom: 14px;
+      font-size: 13.5px;
+      font-weight: 700;
+      color: #1E3A8A;
+      line-height: 1.45;
     }
     .comp-card p {
       font-size: 14.5px;
@@ -708,6 +731,7 @@
       display: flex;
       flex-wrap: wrap;
       gap: 8px;
+      margin-top: auto;
     }
     .skill-tag {
       padding: 5px 11px;
@@ -1771,7 +1795,7 @@
 
     /* Responsive */
     @media (max-width: 980px) {
-      .hero-grid, .case-summary-grid, .personal-grid, .roadmap-grid, .faq-grid, .contact-box, .modal-panel {
+      .hero-grid, .comp-row.row-1, .comp-row.row-2, .case-summary-grid, .personal-grid, .roadmap-grid, .faq-grid, .contact-box, .modal-panel {
         grid-template-columns: 1fr;
       }
       .roadmap-sticky, .faq-aside { position: static; top: auto; }
@@ -2070,82 +2094,90 @@
     <div class="container">
       <div class="sec-head">
         <div>
-          <span class="eyebrow" data-i18n="comp_eyebrow">CORE COMPETENCIES</span>
-          <h2 class="sec-title" data-i18n="comp_title">4 Trụ cột năng lực của Creative Leader</h2>
-          <p class="sec-desc" data-i18n="comp_desc">Kết hợp giữa quản trị vận hành đội ngũ, tư duy Performance Ads thực chiến, phân tích số liệu và tự động hóa bằng AI.</p>
+          <span class="eyebrow" data-i18n="comp_eyebrow">EXECUTIVE COMPETENCIES</span>
+          <h2 class="sec-title" data-i18n="comp_title">4 Trụ cột năng lực của Marketing Leader / Manager</h2>
+          <p class="sec-desc" data-i18n="comp_desc">Kết hợp tư duy kinh doanh (P&amp;L, CIR), quản trị hệ sinh thái đa kênh, xây dựng đội ngũ tự chủ và tăng tốc vận hành toàn phòng bằng AI.</p>
         </div>
       </div>
 
       <div class="comp-grid">
-        <div class="tilt-card comp-card">
-          <div class="glare"></div>
-          <div class="comp-top">
-            <div class="comp-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        <div class="comp-row row-1">
+          <div class="tilt-card comp-card">
+            <div class="glare"></div>
+            <div class="comp-top">
+              <div class="comp-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+              </div>
+              <span class="comp-idx">01</span>
             </div>
-            <span class="comp-idx">01</span>
+            <h3 data-i18n="c1_t">Chiến lược Tăng trưởng, P&amp;L &amp; Quản trị Ngân sách (CIR)</h3>
+            <div class="comp-value" data-i18n="c1_v">Kiểm soát chặt tỷ trọng chi phí Marketing/Doanh thu và chấm dứt đốt ngân sách thiếu đo lường.</div>
+            <p data-i18n="c1_d">Hoạch định Master Plan theo tháng/quý bám sát biên lợi nhuận và mục tiêu doanh thu; trực tiếp phân bổ ngân sách đa kênh, đọc sâu chỉ số kinh doanh (CIR, CAC, ROAS, Lead-to-Sale) và giữ năng lực cầm ngân sách test thực chiến để ra quyết định sát thị trường.</p>
+            <div class="tag-row">
+              <span class="skill-tag" data-i18n="c1_tag1">P&amp;L &amp; CIR Control</span>
+              <span class="skill-tag" data-i18n="c1_tag2">Master Plan</span>
+              <span class="skill-tag" data-i18n="c1_tag3">Performance Scaling</span>
+              <span class="skill-tag" data-i18n="c1_tag4">BOD Dashboard</span>
+            </div>
           </div>
-          <h3 data-i18n="c1_t">Quản trị & Lãnh đạo Đội ngũ</h3>
-          <p data-i18n="c1_d">Dẫn dắt đội ngũ sáng tạo quy mô 5–7 nhân sự, phân bổ KPI, xây dựng quy trình vận hành, tổ chức lịch quay kho Source định kỳ và trực tiếp đứng lớp đào tạo workshop.</p>
-          <div class="tag-row">
-            <span class="skill-tag">Team 7 Nhân sự</span>
-            <span class="skill-tag">Source Production</span>
-            <span class="skill-tag">KPI & SOP</span>
-            <span class="skill-tag">Workshop Trainer</span>
+
+          <div class="tilt-card comp-card">
+            <div class="glare"></div>
+            <div class="comp-top">
+              <div class="comp-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M2 12h20"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+              </div>
+              <span class="comp-idx">02</span>
+            </div>
+            <h3 data-i18n="c2_t">Hệ sinh thái Đa kênh, Thương hiệu &amp; Giữ chân (Full-Funnel)</h3>
+            <div class="comp-value" data-i18n="c2_v">Giảm phụ thuộc Paid Ads nhờ kết hợp tăng trưởng tự nhiên, tối ưu chuyển đổi và khai thác khách cũ.</div>
+            <p data-i18n="c2_d">Đồng bộ định vị thương hiệu và thông điệp lõi xuyên suốt mọi điểm chạm: Paid Ads (Meta/TikTok), Organic Social, SEO/Website, Sàn TMĐT (Shopee/Lazada/TikTok Shop) đến luồng chăm sóc tái mua (CRM/Zalo OA), đồng thời kiểm soát chặt tuân thủ chính sách nền tảng.</p>
+            <div class="tag-row">
+              <span class="skill-tag" data-i18n="c2_tag1">Brand Positioning</span>
+              <span class="skill-tag" data-i18n="c2_tag2">Omni-Channel &amp; E-com</span>
+              <span class="skill-tag" data-i18n="c2_tag3">CRO &amp; CRM Retention</span>
+              <span class="skill-tag" data-i18n="c2_tag4">Organic Growth</span>
+            </div>
           </div>
         </div>
 
-        <div class="tilt-card comp-card">
-          <div class="glare"></div>
-          <div class="comp-top">
-            <div class="comp-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 20V10"/><path d="M18 20V4"/><path d="M6 20v-4"/></svg>
+        <div class="comp-row row-2">
+          <div class="tilt-card comp-card">
+            <div class="glare"></div>
+            <div class="comp-top">
+              <div class="comp-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+              </div>
+              <span class="comp-idx">03</span>
             </div>
-            <span class="comp-idx">02</span>
+            <h3 data-i18n="c3_t">Tổ chức Đội ngũ Đa chức năng &amp; Đồng bộ Sales</h3>
+            <div class="comp-value" data-i18n="c3_v">Xây bộ máy Marketing tự chủ theo quy trình, không đứt gãy nhân sự và gắn chặt mục tiêu doanh số.</div>
+            <p data-i18n="c3_d">Cơ cấu và dẫn dắt team 5–7 nhân sự đa chức năng (Content, Media, Design, SEO, Ads); thiết lập JD/KPI gắn trực tiếp mục tiêu kinh doanh, chuẩn hóa SOP phối hợp Marketing – Sales – CSKH và trực tiếp đào tạo nâng tư duy thực chiến cho đội ngũ.</p>
+            <div class="tag-row">
+              <span class="skill-tag" data-i18n="c3_tag1">Cross-Functional Lead</span>
+              <span class="skill-tag" data-i18n="c3_tag2">KPI &amp; SOP System</span>
+              <span class="skill-tag" data-i18n="c3_tag3">Marketing–Sales Sync</span>
+              <span class="skill-tag" data-i18n="c3_tag4">Internal Training</span>
+            </div>
           </div>
-          <h3 data-i18n="c2_t">Performance Creative & Analytics</h3>
-          <p data-i18n="c2_d">Tư duy kịch bản quảng cáo chuyển đổi cao, trực tiếp cầm ngân sách test Meta Ads, phân tích chỉ số TMĐT/Google Analytics và kiểm soát chặt chính sách quảng cáo ngành thẩm mỹ.</p>
-          <div class="tag-row">
-            <span class="skill-tag">Meta Ads Buying</span>
-            <span class="skill-tag">Funnel Strategy</span>
-            <span class="skill-tag">Beauty Insights</span>
-            <span class="skill-tag">Policy Compliance</span>
-          </div>
-        </div>
 
-        <div class="tilt-card comp-card">
-          <div class="glare"></div>
-          <div class="comp-top">
-            <div class="comp-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+          <div class="tilt-card comp-card">
+            <div class="glare"></div>
+            <div class="comp-top">
+              <div class="comp-icon">
+                <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>
+              </div>
+              <span class="comp-idx">04</span>
             </div>
-            <span class="comp-idx">03</span>
-          </div>
-          <h3 data-i18n="c3_t">AI & Tự động hóa Sản xuất</h3>
-          <p data-i18n="c3_d">Xây dựng hệ thống AI Content Pipeline từ rà quét đối thủ, viết kịch bản chuyển đổi đến dựng hàng loạt video/audio ads, chuẩn hóa chất lượng và nâng năng suất lên 5–10 video/ngày.</p>
-          <div class="tag-row">
-            <span class="skill-tag">AI Content Pipeline</span>
-            <span class="skill-tag">Competitor Radar</span>
-            <span class="skill-tag">Batch Video Ads</span>
-            <span class="skill-tag">Workflow Automation</span>
-          </div>
-        </div>
-
-        <div class="tilt-card comp-card">
-          <div class="glare"></div>
-          <div class="comp-top">
-            <div class="comp-icon">
-              <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polygon points="23 7 16 12 23 17 23 7"/><rect x="1" y="5" width="15" height="14" rx="2"/></svg>
+            <h3 data-i18n="c4_t">AI Marketing Automation &amp; Năng suất Toàn phòng</h3>
+            <div class="comp-value" data-i18n="c4_v">Rút ngắn thời gian tung chiến dịch và nhân bản sản lượng nội dung mà không phình to chi phí nhân sự.</div>
+            <p data-i18n="c4_d">Ứng dụng AI &amp; tự động hóa vào toàn chuỗi vận hành phòng Marketing — từ rà quét đối thủ, phân tích insight, sản xuất nội dung đa định dạng (5–10 video chuyển đổi/ngày) đến kiểm soát tiến độ — trong khi vẫn giữ chất liệu thật từ kho Source để bảo vệ uy tín thương hiệu.</p>
+            <div class="tag-row">
+              <span class="skill-tag" data-i18n="c4_tag1">AI Marketing Ops</span>
+              <span class="skill-tag" data-i18n="c4_tag2">Competitor Radar</span>
+              <span class="skill-tag" data-i18n="c4_tag3">High-Speed Production</span>
+              <span class="skill-tag" data-i18n="c4_tag4">Workflow Automation</span>
             </div>
-            <span class="comp-idx">04</span>
-          </div>
-          <h3 data-i18n="c4_t">Sản xuất Media & Xây kênh Tăng trưởng</h3>
-          <p data-i18n="c4_d">Định hướng hình ảnh, quay dựng video thực chiến, xây dựng kênh TikTok/Reels tăng trưởng tự nhiên và tạo đơn hàng trực tiếp (cả kênh thương hiệu lẫn kênh cá nhân trăm nghìn followers).</p>
-          <div class="tag-row">
-            <span class="skill-tag">TikTok & Reels</span>
-            <span class="skill-tag">Viral Scripting</span>
-            <span class="skill-tag">Art Direction</span>
-            <span class="skill-tag">E-commerce Funnel</span>
           </div>
         </div>
       </div>
@@ -2866,17 +2898,37 @@
         kpi3_s: "Chuẩn hóa 5–10 video chuyển đổi/ngày bằng quy trình AI",
         kpi4_t: "Followers TikTok @quengvau",
         kpi4_s: "Video cao nhất đạt 6 triệu views & 4.3M+ lượt thích",
-        comp_eyebrow: "CORE COMPETENCIES",
-        comp_title: "4 Trụ cột năng lực của Creative Leader",
-        comp_desc: "Kết hợp giữa quản trị vận hành đội ngũ, tư duy Performance Ads thực chiến, phân tích số liệu và tự động hóa bằng AI.",
-        c1_t: "Quản trị & Lãnh đạo Đội ngũ",
-        c1_d: "Dẫn dắt đội ngũ sáng tạo quy mô 5–7 nhân sự, phân bổ KPI, xây dựng quy trình vận hành, tổ chức lịch quay kho Source định kỳ và trực tiếp đứng lớp đào tạo workshop.",
-        c2_t: "Performance Creative & Analytics",
-        c2_d: "Tư duy kịch bản quảng cáo chuyển đổi cao, trực tiếp cầm ngân sách test Meta Ads, phân tích chỉ số TMĐT/Google Analytics và kiểm soát chặt chính sách quảng cáo ngành thẩm mỹ.",
-        c3_t: "AI & Tự động hóa Sản xuất",
-        c3_d: "Xây dựng hệ thống AI Content Pipeline từ rà quét đối thủ, viết kịch bản chuyển đổi đến dựng hàng loạt video/audio ads, chuẩn hóa chất lượng và nâng năng suất lên 5–10 video/ngày.",
-        c4_t: "Sản xuất Media & Xây kênh Tăng trưởng",
-        c4_d: "Định hướng hình ảnh, quay dựng video thực chiến, xây dựng kênh TikTok/Reels tăng trưởng tự nhiên và tạo đơn hàng trực tiếp (cả kênh thương hiệu lẫn kênh cá nhân trăm nghìn followers).",
+        comp_eyebrow: "EXECUTIVE COMPETENCIES",
+        comp_title: "4 Trụ cột năng lực của Marketing Leader / Manager",
+        comp_desc: "Kết hợp tư duy kinh doanh (P&amp;L, CIR), quản trị hệ sinh thái đa kênh, xây dựng đội ngũ tự chủ và tăng tốc vận hành toàn phòng bằng AI.",
+        c1_t: "Chiến lược Tăng trưởng, P&amp;L &amp; Quản trị Ngân sách (CIR)",
+        c1_v: "Kiểm soát chặt tỷ trọng chi phí Marketing/Doanh thu và chấm dứt đốt ngân sách thiếu đo lường.",
+        c1_d: "Hoạch định Master Plan theo tháng/quý bám sát biên lợi nhuận và mục tiêu doanh thu; trực tiếp phân bổ ngân sách đa kênh, đọc sâu chỉ số kinh doanh (CIR, CAC, ROAS, Lead-to-Sale) và giữ năng lực cầm ngân sách test thực chiến để ra quyết định sát thị trường.",
+        c1_tag1: "P&amp;L &amp; CIR Control",
+        c1_tag2: "Master Plan",
+        c1_tag3: "Performance Scaling",
+        c1_tag4: "BOD Dashboard",
+        c2_t: "Hệ sinh thái Đa kênh, Thương hiệu &amp; Giữ chân (Full-Funnel)",
+        c2_v: "Giảm phụ thuộc Paid Ads nhờ kết hợp tăng trưởng tự nhiên, tối ưu chuyển đổi và khai thác khách cũ.",
+        c2_d: "Đồng bộ định vị thương hiệu và thông điệp lõi xuyên suốt mọi điểm chạm: Paid Ads (Meta/TikTok), Organic Social, SEO/Website, Sàn TMĐT (Shopee/Lazada/TikTok Shop) đến luồng chăm sóc tái mua (CRM/Zalo OA), đồng thời kiểm soát chặt tuân thủ chính sách nền tảng.",
+        c2_tag1: "Brand Positioning",
+        c2_tag2: "Omni-Channel &amp; E-com",
+        c2_tag3: "CRO &amp; CRM Retention",
+        c2_tag4: "Organic Growth",
+        c3_t: "Tổ chức Đội ngũ Đa chức năng &amp; Đồng bộ Sales",
+        c3_v: "Xây bộ máy Marketing tự chủ theo quy trình, không đứt gãy nhân sự và gắn chặt mục tiêu doanh số.",
+        c3_d: "Cơ cấu và dẫn dắt team 5–7 nhân sự đa chức năng (Content, Media, Design, SEO, Ads); thiết lập JD/KPI gắn trực tiếp mục tiêu kinh doanh, chuẩn hóa SOP phối hợp Marketing – Sales – CSKH và trực tiếp đào tạo nâng tư duy thực chiến cho đội ngũ.",
+        c3_tag1: "Cross-Functional Lead",
+        c3_tag2: "KPI &amp; SOP System",
+        c3_tag3: "Marketing–Sales Sync",
+        c3_tag4: "Internal Training",
+        c4_t: "AI Marketing Automation &amp; Năng suất Toàn phòng",
+        c4_v: "Rút ngắn thời gian tung chiến dịch và nhân bản sản lượng nội dung mà không phình to chi phí nhân sự.",
+        c4_d: "Ứng dụng AI &amp; tự động hóa vào toàn chuỗi vận hành phòng Marketing — từ rà quét đối thủ, phân tích insight, sản xuất nội dung đa định dạng (5–10 video chuyển đổi/ngày) đến kiểm soát tiến độ — trong khi vẫn giữ chất liệu thật từ kho Source để bảo vệ uy tín thương hiệu.",
+        c4_tag1: "AI Marketing Ops",
+        c4_tag2: "Competitor Radar",
+        c4_tag3: "High-Speed Production",
+        c4_tag4: "Workflow Automation",
         f_all: "Tất cả Case Studies",
         seoul_desc: "<strong>Vai trò: Leader Creative Ads (Team 7 nhân sự).</strong> Giải bài toán chống bão hòa nội dung (Ad Fatigue) ở quy mô ngân sách 3 tỷ/tháng thông qua tổ chức kho Source chủ động, trực tiếp cầm ngân sách test 5 triệu/ngày và chuẩn hóa dây chuyền sản xuất bằng AI.",
         meter_title: "TỶ TRỌNG ĐÓNG GÓP NGÂN SÁCH QUẢNG CÁO",
@@ -2980,17 +3032,37 @@
         kpi3_s: "Standardized 5–10 high-converting videos/day via AI workflows",
         kpi4_t: "Personal TikTok @quengvau",
         kpi4_s: "Peak video reaching 6M views & 4.3M+ total likes",
-        comp_eyebrow: "CORE COMPETENCIES",
-        comp_title: "4 Core Pillars of a Creative Leader",
-        comp_desc: "Combining team leadership, hands-on performance media buying, multi-channel analytics, and AI workflow automation.",
-        c1_t: "Team & Production Leadership",
-        c1_d: "Leading 5–7 member creative teams, assigning KPIs, coordinating ongoing raw source shoots, and facilitating internal & academy workshops.",
-        c2_t: "Performance Creative & Analytics",
-        c2_d: "Conversion-focused ad scripting, live Meta Ads budget management, e-commerce/GA analytics, and strict aesthetic ad policy compliance.",
-        c3_t: "AI & Production Automation",
-        c3_d: "Operating an end-to-end AI Content Pipeline from competitor research to scripting and batch video editing at 5–10 conversion videos/day.",
-        c4_t: "Media Production & Channel Growth",
-        c4_d: "Visual direction, hands-on video shooting/editing, and organic TikTok/Reels channel growth driving direct revenue.",
+        comp_eyebrow: "EXECUTIVE COMPETENCIES",
+        comp_title: "4 Core Pillars of a Marketing Leader / Manager",
+        comp_desc: "Combining commercial P&amp;L &amp; CIR discipline, full-funnel multi-channel management, self-sufficient team leadership, and department-wide AI acceleration.",
+        c1_t: "Growth Strategy, P&amp;L &amp; Budget Governance (CIR)",
+        c1_v: "Enforce strict Marketing Cost-to-Revenue (CIR) discipline and eliminate unmeasured ad spend.",
+        c1_d: "Architect monthly and quarterly Master Plans aligned to gross margin and revenue targets; allocate multi-channel budgets, analyze commercial KPIs (CIR, CAC, ROAS, Lead-to-Sale), and retain hands-on test budgeting to keep decisions grounded in real market data.",
+        c1_tag1: "P&amp;L &amp; CIR Control",
+        c1_tag2: "Master Plan",
+        c1_tag3: "Performance Scaling",
+        c1_tag4: "BOD Dashboard",
+        c2_t: "Omni-Channel Ecosystem, Brand &amp; Retention (Full-Funnel)",
+        c2_v: "Reduce Paid Ads dependency by uniting organic growth, conversion optimization, and customer retention.",
+        c2_d: "Align brand positioning and core messaging across every touchpoint: Paid Ads (Meta/TikTok), Organic Social, SEO/Website, E-commerce marketplaces (Shopee/Lazada/TikTok Shop), and repeat-purchase flows (CRM/Zalo OA), while enforcing strict platform policy compliance.",
+        c2_tag1: "Brand Positioning",
+        c2_tag2: "Omni-Channel &amp; E-com",
+        c2_tag3: "CRO &amp; CRM Retention",
+        c2_tag4: "Organic Growth",
+        c3_t: "Cross-Functional Team Leadership &amp; Sales Alignment",
+        c3_v: "Build a process-driven, resilient Marketing organization tightly synced to Sales and revenue goals.",
+        c3_d: "Structure and lead 5–7 cross-functional specialists (Content, Media, Design, SEO, Ads); set revenue-linked JDs/KPIs, standardize closed-loop Marketing – Sales – CS SOPs, and personally train staff to elevate commercial thinking and execution.",
+        c3_tag1: "Cross-Functional Lead",
+        c3_tag2: "KPI &amp; SOP System",
+        c3_tag3: "Marketing–Sales Sync",
+        c3_tag4: "Internal Training",
+        c4_t: "AI Marketing Automation &amp; Department Productivity",
+        c4_v: "Shorten campaign time-to-market and multiply content output without bloating headcount costs.",
+        c4_d: "Embed AI &amp; automation across the entire Marketing workflow — from competitor radar and insight synthesis to multi-format production (5–10 conversion videos/day) and progress tracking — while preserving authentic raw source assets to protect brand credibility.",
+        c4_tag1: "AI Marketing Ops",
+        c4_tag2: "Competitor Radar",
+        c4_tag3: "High-Speed Production",
+        c4_tag4: "Workflow Automation",
         f_all: "All Case Studies",
         seoul_desc: "<strong>Role: Creative Ads Leader (7-Member Team).</strong> Solving ad fatigue at a 3B VND/month spend scale through structured source production, live 5M/day testing, and an AI-powered content pipeline.",
         meter_title: "AD BUDGET IMPACT SHARE",
