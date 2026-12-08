@@ -37,7 +37,7 @@
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
-    html { scroll-behavior: smooth; }
+    html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
     body {
       font-family: var(--font-sans);
       color: var(--ink);
@@ -387,12 +387,13 @@
       margin-bottom: 20px;
     }
     .hero-title {
-      font-size: clamp(38px, 5vw, 62px);
+      font-size: clamp(30px, 4.6vw, 60px);
       font-weight: 900;
-      line-height: 1.07;
+      line-height: 1.08;
       letter-spacing: -0.035em;
       color: var(--ink);
       margin-bottom: 18px;
+      text-wrap: balance;
     }
     .hero-title .serif-accent {
       font-family: var(--font-serif);
@@ -614,11 +615,16 @@
       margin-bottom: 44px;
     }
     .sec-title {
-      font-size: clamp(30px, 3.6vw, 44px);
+      font-size: clamp(27px, 3.4vw, 42px);
       font-weight: 900;
-      line-height: 1.12;
+      line-height: 1.14;
       letter-spacing: -0.03em;
       margin-bottom: 10px;
+      text-wrap: balance;
+    }
+    .nowrap-phrase {
+      white-space: nowrap;
+      display: inline-block;
     }
     .sec-desc {
       max-width: 650px;
@@ -1287,12 +1293,16 @@
     .roadmap-grid {
       display: grid;
       grid-template-columns: 0.78fr 1.22fr;
-      gap: 56px;
+      gap: clamp(32px, 4vw, 56px);
       align-items: start;
     }
     .roadmap-sticky {
       position: sticky;
       top: 104px;
+    }
+    .roadmap-sticky .sec-title {
+      font-size: clamp(26px, 3vw, 39px);
+      line-height: 1.16;
     }
     .roadmap-summary-pills {
       display: grid;
@@ -1467,7 +1477,7 @@
     .faq-grid {
       display: grid;
       grid-template-columns: 0.75fr 1.25fr;
-      gap: 52px;
+      gap: clamp(32px, 3.8vw, 52px);
       align-items: start;
     }
     .faq-aside {
@@ -1799,6 +1809,11 @@
     .toast.show { opacity: 1; transform: translateX(-50%) translateY(0); }
 
     /* Responsive */
+    @media (max-width: 1180px) and (min-width: 981px) {
+      .hero-grid { gap: 36px; }
+      .float-badge.top-left { left: -14px; }
+      .float-badge.bottom-right { right: -14px; }
+    }
     @media (max-width: 980px) {
       .hero-grid, .case-summary-grid, .personal-grid, .roadmap-grid, .faq-grid, .contact-box, .modal-panel {
         grid-template-columns: 1fr;
@@ -1850,6 +1865,8 @@
       }
     }
     @media (max-width: 768px) {
+      section { padding: 68px 0; }
+      .hero-section { padding: 104px 0 56px; }
       .navbar { padding: 10px 16px; }
       .nav-brand { white-space: nowrap; gap: 8px; }
       .nav-actions { gap: 8px; }
@@ -1907,6 +1924,9 @@
       .faq-answer-inner p { padding: 0 18px 18px; font-size: 14px; }
     }
     @media (max-width: 480px) {
+      .container { padding: 0 18px; }
+      section { padding: 56px 0; }
+      .hero-section { padding: 92px 0 48px; }
       .navbar { padding: 9px 12px; }
       .nav-inner { gap: 8px; }
       .nav-brand { font-size: 13.5px; gap: 6px; }
@@ -2473,7 +2493,7 @@
       <div class="roadmap-grid">
         <div class="roadmap-sticky">
           <span class="eyebrow" data-i18n="rm_eyebrow">60-DAY PROBATION IMPACT</span>
-          <h2 class="sec-title" data-i18n="rm_title">Lộ trình tạo giá trị toàn diện trong 2 Tháng Thử việc</h2>
+          <h2 class="sec-title" data-i18n="rm_title">Lộ trình tạo giá trị toàn diện trong <span class="nowrap-phrase">2 Tháng Thử việc</span></h2>
           <p class="sec-desc" data-i18n="rm_desc">Kết hợp tư duy tổng quan của một Marketing Manager (Kinh doanh, Thương hiệu, Đa kênh, Nhân sự & CIR) với tốc độ triển khai bằng AI — chỉ cần 2–4 tuần để kiểm toán 360° & chuẩn hóa bộ máy, dành trọn tháng 2 cho chiến dịch tổng lực và tối ưu CIR.</p>
           <div class="roadmap-summary-pills">
             <div class="roadmap-summary-item">
@@ -2989,7 +3009,7 @@
         sendora_desc: "<strong>Vai trò: Creative Lead / Marketing Leader (Team 5 nhân sự).</strong> Dẫn dắt đội ngũ gồm Content Social, SEO, Quay Dựng, Thiết Kế và Ads phát triển thương hiệu Thiết bị Thẩm mỹ – Y khoa đa kênh.",
         arnold_desc: "<strong>Vai trò: Founder & Điều hành kinh doanh.</strong> Xây dựng tư duy chủ doanh nghiệp toàn diện từ nghiên cứu sản phẩm, tối ưu phễu sàn TMĐT đến xây kênh TikTok bán hàng trực tiếp.",
         rm_eyebrow: "60-DAY PROBATION IMPACT",
-        rm_title: "Lộ trình tạo giá trị toàn diện trong 2 Tháng Thử việc",
+        rm_title: 'Lộ trình tạo giá trị toàn diện trong <span class="nowrap-phrase">2 Tháng Thử việc</span>',
         rm_desc: "Kết hợp tư duy tổng quan của một Marketing Manager (Kinh doanh, Thương hiệu, Đa kênh, Nhân sự & CIR) với tốc độ triển khai bằng AI — chỉ cần 2–4 tuần để kiểm toán 360° & chuẩn hóa bộ máy, dành trọn tháng 2 cho chiến dịch tổng lực và tối ưu CIR.",
         rm_sum_1: "Kiểm toán 360°, cắt chi phí lãng phí, chuẩn hóa SOP đa kênh & đưa AI vào vận hành toàn phòng.",
         rm_sum_2: "Triển khai chiến dịch tổng lực, tối ưu chuyển đổi (CRO/Retention), kiểm soát chặt CIR & chuyển giao tự chủ đội ngũ.",
@@ -3123,7 +3143,7 @@
         sendora_desc: "<strong>Role: Creative Lead / Marketing Leader (5-Member Team).</strong> Managed Social, SEO, Video Production, Design, and Paid Ads for an Aesthetic & Medical Equipment brand.",
         arnold_desc: "<strong>Role: Founder & Business Owner.</strong> Built full-funnel founder mindset spanning product positioning, e-commerce optimization, and viral TikTok sales.",
         rm_eyebrow: "60-DAY PROBATION IMPACT",
-        rm_title: "Comprehensive Value Roadmap in 60-Day Probation",
+        rm_title: 'Comprehensive Value Roadmap in <span class="nowrap-phrase">60-Day Probation</span>',
         rm_desc: "Combining a holistic Marketing Manager perspective (P&L, Brand, Multi-Channel, People & CIR) with AI execution speed — just 2–4 weeks for a full 360° audit & system standardization, dedicating Month 2 entirely to integrated growth campaigns and CIR optimization.",
         rm_sum_1: "Complete 360° audit, cut inefficient spend, standardize multi-channel SOPs & embed AI across department workflows.",
         rm_sum_2: "Execute full-scale revenue campaigns, optimize CRO & retention, enforce CIR discipline & build a self-sufficient team.",
